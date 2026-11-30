@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap');
+
+.menu-text {
+  font-family: 'Dancing Script', cursive;
+}
+
+.instagram-story {
+    position: relative;
+    width: 100%;
+    height: 90vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* .instagram-story {
+    position: relative;
+    width: 100%;
+    max-width: 360px; 
+    aspect-ratio: 9 / 16; 
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+} */
+
+
+.story-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: blur(5px) brightness(0.3);
+    /* Розмиття та затемнення */
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu-text {
+    color: white;
+    font-size: 2rem;
+    text-align: center;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.menu-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-item {
+    font-size: 1.7rem; /* Зменшений розмір для гармонії з основним заголовком */
+    margin: 15px 0; /* Трохи більший відступ для візуального розділення */
+    line-height: 1.3;
+}
+
+
+
+.note {
+    font-size: 1.1rem; /* Розмір шрифту для примітки */
+    margin-top: 55px; /* Відступ зверху для розділення з меню */
+
+    color: white; /* Колір тексту */
+    text-align: center; /* Центрування тексту */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6); /* Тінь для покращення читабельності */
+    position: relative; /* Відносна позиція для точного розміщення */
+}
+
+.logo {
+    width: 150px; /* Ширина логотипа */
+    margin-bottom: 55px; /* Відступ знизу для розділення з меню */
+    display: block; /* Для забезпечення правильного відображення */
+    margin-left: auto; /* Центруємо логотип */
+    margin-right: auto; /* Центруємо логотип */
+    filter: invert(100%);
+
+
+}
+
+
+
+
+
+
+.download-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: white;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.download-button:hover {
+    background-color: #45a049;
+}
+
+
+
+
+
+
+
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    align-items: center;
+}
+
+label {
+    margin: 10px 0;
+
+    display: flex; /* Додаємо флекс для вирівнювання */
+    align-items: center; /* Центруємо текст та повзунок */
+}
+
+input[type="range"] {
+    width: 300px;
+    margin: 0 10px;
+}
+
+span {
+    margin-left: 10px; /* Відступ для відсотка */
+    font-size: 1.2rem; /* Розмір шрифту для відсотка */
+}
+
+
+
+
+
+input[type="file"] {
+    margin: 20px 0; /* Відступ зверху та знизу */
+    color: white; /* Колір тексту */
+}
